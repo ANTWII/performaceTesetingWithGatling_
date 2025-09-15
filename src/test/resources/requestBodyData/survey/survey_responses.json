@@ -1,0 +1,99 @@
+[
+  {
+    "question_id": "103",
+    "duration": "#{duration103}",
+    "answer_id": "#{answerId103}"
+  },
+  {
+    "question_id": "104",
+    "duration": "#{duration104}",
+    "answer_id": "#{answerId104}"
+  },
+  {
+    "question_id": "105",
+    "duration": "#{duration105}",
+    "answer_id": "#{answerId105}"
+  },
+  {
+    "question_id": "106",
+    "duration": "#{duration106}",
+    "answer_id": "#{answerId106}"
+  },
+  {
+    "question_id": "107",
+    "duration": "#{duration107}",
+    "answer_id": "#{answerId107}"
+  },
+  {
+    "question_id": "108",
+    "duration": "#{duration108}",
+    "answer_id": "#{answerId108}"
+  },
+  {
+    "question_id": "110",
+    "duration": "#{duration110}",
+    "answer_id": "#{answerId110}"
+  },
+  {
+    "question_id": "201",
+    "duration": "#{duration201}",
+    "answer_id": "#{answerId201}"
+  },
+  {
+    "question_id": "202",
+    "duration": "#{duration202}",
+    "answer_id": "#{answerId202}"
+  },
+  {
+    "question_id": "203",
+    "duration": "#{duration203}",
+    "answer_id": "#{answerId203}"
+  },
+  {
+    "question_id": "204",
+    "duration": "#{duration204}",
+    "answer": "#{profession}"
+  },
+  {
+    "question_id": "205",
+    "duration": "#{duration205}",
+    "answer_id": "#{answerId205}"
+  },
+  {
+    "question_id": "207",
+    "duration": "#{duration207}",
+    "answer_id": "2"
+  },
+  {
+    "question_id": "208",
+    "duration": "#{duration208}",
+    "answer_id": "#{answerId208}"
+  },
+  {
+    "question_id": "102",
+    "duration": "#{duration102}",
+    "full_name": "#{fullName}",
+    "phone_number": "#{phoneNumber}"
+  },
+  {
+    "question_id": "109",
+    "duration": "#{duration109}",
+    "answer_id": "#{answerId109}"
+  },
+  {
+    "question_id": "301",
+    "duration": "#{duration301}",
+    "full_name": "#{fullName2}",
+    "phone_number": "#{phoneNumber2}"
+  },
+  {
+    "question_id": "302",
+    "duration": "#{duration302}",
+    "answer_id": "#{answerId302}"
+  },
+  {
+    "question_id": "303",
+    "duration": "#{duration303}",
+    "answer_id": "#{answerId303}"
+  }
+]
